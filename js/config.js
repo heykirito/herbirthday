@@ -29,7 +29,7 @@ window.BIRTHDAY_CONFIG = {
   counter: {
     show: true,
     startDate: "2025-06-26", // Format: YYYY-MM-DD (26th June 2025)
-    endDate: "2026-09-27",   // Format: YYYY-MM-DD (27th September 2026 -> 458 days)
+    endDate: "",   // leaving empty to count upto today
     label: "Days of loving you and counting...",
   },
 
